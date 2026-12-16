@@ -1,0 +1,192 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #111317;
+  color: #e5e7eb;
+  line-height: 1.5;
+}
+
+.lacak-container {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.lacak-box {
+  background-color: #1a1d24;
+  border: 1px solid #2b303c;
+  border-radius: 10px;
+  padding: 22px;
+  margin-bottom: 16px;
+}
+
+.lacak-header {
+  margin-bottom: 16px;
+}
+
+.lacak-title {
+  margin: 0 0 4px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #f3f4f6;
+}
+
+.lacak-subtitle {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+.form-lacak {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input-anonim {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 0.92rem;
+  color: #f3f4f6;
+  background-color: #12151b;
+  border: 1px solid #323846;
+  border-radius: 7px;
+  outline: none;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  letter-spacing: 0.04em;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.input-anonim::placeholder {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  letter-spacing: normal;
+  color: #6b7280;
+}
+
+.input-anonim:focus {
+  border-color: #6b7280;
+  box-shadow: 0 0 0 3px rgba(156, 163, 175, 0.14);
+}
+
+.btn-cek {
+  margin-top: 4px;
+  width: 100%;
+  padding: 10px 16px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #f9fafb;
+  background-color: #252a35;
+  border: 1px solid #3b4252;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-cek:hover {
+  background-color: #303746;
+  border-color: #4b5563;
+}
+
+.pesan-galat {
+  background-color: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  color: #fca5a5;
+  padding: 11px 14px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  margin-bottom: 16px;
+}
+
+.hasil-status-card {
+  background-color: #1a1d24;
+  border: 1px solid #2b303c;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tabel-status {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.tabel-status th,
+.tabel-status td {
+  padding: 11px 16px;
+  text-align: left;
+  border-bottom: 1px solid #262b36;
+}
+
+.tabel-status tr:last-child th,
+.tabel-status tr:last-child td {
+  border-bottom: none;
+}
+
+.tabel-status th {
+  width: 38%;
+  color: #9ca3af;
+  font-weight: 500;
+  background-color: #15181e;
+}
+
+.tabel-status td {
+  color: #f3f4f6;
+}
+
+.kode-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.88rem;
+  color: #d1d5db;
+}
+
+.badge-status {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  background-color: rgba(148, 163, 184, 0.14);
+  color: #cbd5e1;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+}
+
+.badge-diterima {
+  background-color: rgba(96, 165, 250, 0.14);
+  color: #93c5fd;
+  border-color: rgba(96, 165, 250, 0.35);
+}
+
+.badge-diproses {
+  background-color: rgba(251, 191, 36, 0.14);
+  color: #fcd34d;
+  border-color: rgba(251, 191, 36, 0.35);
+}
+
+.badge-selesai {
+  background-color: rgba(74, 222, 128, 0.14);
+  color: #86efac;
+  border-color: rgba(74, 222, 128, 0.35);
+}
+
+.nav-bawah {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  font-size: 0.85rem;
+}
+
+.nav-bawah a {
+  color: #9ca3af;
+  text-decoration: none;
+}
+
+.nav-bawah a:hover {
+  color: #f3f4f6;
+  text-decoration: underline;
+}

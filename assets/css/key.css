@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #111317;
+  color: #e5e7eb;
+  line-height: 1.5;
+}
+
+.hasil-card {
+  max-width: 540px;
+  margin: 0 auto;
+  background-color: #1a1d24;
+  border: 1px solid #2b303c;
+  border-radius: 10px;
+  padding: 24px;
+}
+
+.peringatan-kunci {
+  background-color: rgba(239, 68, 68, 0.14);
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  color: #fca5a5;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  margin-bottom: 18px;
+}
+
+.detail-kredensial {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.baris-kredensial {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background-color: #12151b;
+  border: 1px solid #2d3340;
+  border-radius: 7px;
+  padding: 10px 14px;
+  font-size: 0.92rem;
+}
+
+.label-kredensial {
+  color: #9ca3af;
+}
+
+.nilai-kode {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #93c5fd;
+  background-color: transparent;
+  padding: 0;
+}
+
+.aksi-hasil {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tombol-aksi {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.tombol-salin {
+  background-color: transparent;
+  color: #e5e7eb;
+  border: 1px solid #3b4252;
+}
+
+.tombol-salin:hover {
+  background-color: #242934;
+  color: #ffffff;
+}
+
+.tombol-tracking {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: 1px solid #2563eb;
+}
+
+.tombol-tracking:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+}
